@@ -399,9 +399,9 @@ async function initializeAudio() {
     // Prevent it from showing in AirPlay if desired
     htmlAudio.setAttribute('x-webkit-airplay', 'deny');
     
-    // Use cloud storage URL only
+    // Same-origin media path (uploaded by infra/deploy.sh)
     const audioUrls = [
-      'https://storage.googleapis.com/exhibition-pictures/audio/fm_synth_quantum.wav'
+      'media/audio/fm_synth_quantum.wav'
     ];
     
     let audioLoaded = false;
