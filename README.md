@@ -1,5 +1,7 @@
 # Quantum Symbols Project
 
+Live at [qntm.rorads.com](https://qntm.rorads.com). Write-up: [A 'Day-Build' with Cursor and Typescript](https://rorads.com/writing/typescript-for-quantum-art/).
+
 ## Overview
 The Quantum Symbols project is a minimal and visually striking single-page application (SPA) that features a set of floating symbols inspired by quantum themes. The application is designed to be mobile-optimized and works seamlessly across all modern browsers, including Chrome, Edge, Safari, Opera, Brave, and Arc.
 
