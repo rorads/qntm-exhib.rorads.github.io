@@ -79,7 +79,8 @@ offline_pictures/
 
 To add or remove images: change `offline_pictures/`, regenerate thumbnails if needed
 (`sips -Z 800 -s formatOptions 70 <full> --out <thumb>`), update the manifest,
-`npm run build`, then `infra/deploy.sh`.
+`npm run build`, commit, then `infra/deploy.sh` (photos aren't in git, so a push
+doesn't upload them). Anything else deploys when `dist/` is pushed to `main`.
 
 The masters are in iCloud Drive: `Documents/TransferNow-Quantum Playground`
 (full) and `Documents/qntm-pictures-for-publication/mains`.
